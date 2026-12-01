@@ -1,0 +1,23 @@
+[
+  {
+    "id": "m1",
+    "texte": "Exemple fictif : remplace ce texte par une mesure du programme et, si tu veux, ton argumentaire en deux phrases.",
+    "ref": "Chapitre à renseigner",
+    "themes": ["logement"],
+    "profils": ["locataire"]
+  },
+  {
+    "id": "m2",
+    "texte": "Exemple fictif : une deuxième mesure, associée à plusieurs thèmes et plusieurs profils.",
+    "ref": "Chapitre à renseigner",
+    "themes": ["retraites", "travail"],
+    "profils": ["retraité", "salarié"]
+  },
+  {
+    "id": "m3",
+    "texte": "Exemple fictif : une troisième mesure, sur un autre thème.",
+    "ref": "Chapitre à renseigner",
+    "themes": ["santé"],
+    "profils": ["parent"]
+  }
+]

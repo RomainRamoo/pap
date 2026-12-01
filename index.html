@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Mémo porte-à-porte</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Mémo porte-à-porte</h1>
+  <input id="q" type="search" placeholder="Rechercher un mot-clé…" autocomplete="off" aria-label="Rechercher">
+</header>
+<main>
+  <div id="filtres"></div>
+  <p id="compte" class="meta" aria-live="polite"></p>
+  <section id="liste"></section>
+
+  <details class="aide">
+    <summary>Ajouter une mesure (aide à la saisie)</summary>
+    <p class="meta">Remplis les champs, copie le bloc généré et colle-le dans <code>data.json</code>, entre deux entrées (sans oublier la virgule).</p>
+    <label>Texte de la mesure <textarea id="f-texte" rows="3"></textarea></label>
+    <label>Référence <input id="f-ref" type="text" placeholder="Chapitre, numéro…"></label>
+    <label>Profils (séparés par des virgules) <input id="f-profils" type="text" placeholder="retraité, étudiant"></label>
+    <label>Thèmes (séparés par des virgules) <input id="f-themes" type="text" placeholder="logement, santé"></label>
+    <div class="ligne">
+      <button id="b-gen" type="button" class="pri">Générer le bloc</button>
+      <button id="b-copie" type="button">Copier</button>
+    </div>
+    <pre id="sortie" aria-live="polite"></pre>
+  </details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
