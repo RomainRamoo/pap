@@ -14,10 +14,15 @@
     "profils": ["retraité", "salarié", "outre-mer"]
   },
   {
-    "id": "m3",
-    "texte": "Exemple fictif : une troisième mesure, sur un autre thème.",
-    "ref": "Chapitre à renseigner",
-    "themes": ["santé"],
-    "profils": ["parent"]
+  "id": "m3",
+  "texte": "Relocaliser les productions essentielles à la vie de notre pays.",
+  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.31",
+  "themes": [
+    "production",
+    "industrie"
+  ],
+  "profils": [
+    "salarié"
+  ]
   }
 ]
