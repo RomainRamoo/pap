@@ -4,14 +4,14 @@
     "texte": "Inscrire dans la Constitution le principe de la règle verte , selon laquelle on ne prélève pas d'avantage sur la nature que ce qu'elle est en état de reconstituer",
     "ref": "Chapitre 1 Planification écologique p.27",
     "themes": ["écologie", "mesure clé"],
-    "profils": ["locataire"]
+    "profils": ["écologiste"]
   },
   {
     "id": "m2",
     "texte": "Faire des Outre-mer des territoires pilotes de la planification écologique : circuits courts, autonomie énergétique et 100 % renouvelable, autosuffisance alimentaire, politique maritime, protéction de la biodiversité.",
     "ref": "Chapitre 1 Planification écologique p.29",
     "themes": ["écologie", "mesure clé", "outre-mer"],
-    "profils": ["retraité", "salarié", "outre-mer"]
+    "profils": ["écologiste", "outre-mer"]
   },
   {
   "id": "m3",
@@ -19,5 +19,26 @@
   "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.31",
   "themes": ["production","mesure clé", "industrie"],
   "profils": ["salarié"]
+  },
+  {
+  "id": "m4",
+  "texte": "Lancer un grand plan d'investissements écologiquement et socialement utiles.",
+  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.33",
+  "themes": ["production","mesure clé", "industrie"],
+  "profils": ["salarié"]
+  },
+  {
+  "id": "m5",
+  "texte": "Adopter des mesures antidumping d'urgence sur les industries stratégiques : sidérurgie, automobile, pharmaceutique.",
+  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.34",
+  "themes": ["production","mesure clé", "industrie"],
+  "profils": ["salarié"]
+  },
+  {
+  "id": "m6",
+  "texte": "Engager un plan global de rénovation de nos infrastructures pour les adapter au changement climatique.",
+  "ref": "Planifier l'adaptation au changement climatique p.37",
+  "themes": ["production","mesure clé", "industrie", "écologie"],
+  "profils": ["écologiste"]
   }
 ]
