@@ -2,43 +2,92 @@
   {
     "id": "m1",
     "texte": "Inscrire dans la Constitution le principe de la règle verte , selon laquelle on ne prélève pas d'avantage sur la nature que ce qu'elle est en état de reconstituer",
-    "ref": "Chapitre 1 Planification écologique p.27",
+    "ref": "Planification écologique p.27",
     "themes": ["écologie", "mesure clé"],
     "profils": ["écologiste"]
   },
   {
     "id": "m2",
     "texte": "Faire des Outre-mer des territoires pilotes de la planification écologique : circuits courts, autonomie énergétique et 100 % renouvelable, autosuffisance alimentaire, politique maritime, protéction de la biodiversité.",
-    "ref": "Chapitre 1 Planification écologique p.29",
+    "ref": "Planification écologique p.29",
     "themes": ["écologie", "mesure clé", "outre-mer"],
     "profils": ["écologiste", "outre-mer"]
   },
   {
   "id": "m3",
   "texte": "Relocaliser les productions essentielles à la vie de notre pays.",
-  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.31",
-  "themes": ["production","mesure clé", "industrie"],
-  "profils": ["salarié"]
+  "ref": "Produire nous-mêmes pour répondre aux besoins p.31",
+  "themes": ["production","mesure clé", "industrie", "emploi"],
+  "profils": ["salarié.e"]
   },
   {
   "id": "m4",
   "texte": "Lancer un grand plan d'investissements écologiquement et socialement utiles.",
-  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.33",
+  "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
   "themes": ["production","mesure clé", "industrie"],
-  "profils": ["salarié"]
+  "profils": ["salarié.e"]
   },
   {
   "id": "m5",
   "texte": "Adopter des mesures antidumping d'urgence sur les industries stratégiques : sidérurgie, automobile, pharmaceutique.",
-  "ref": "Chapitre 2 Produire nous-mêmes pour répondre aux besoins p.34",
+  "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
   "themes": ["production","mesure clé", "industrie"],
-  "profils": ["salarié"]
+  "profils": ["salarié.e"]
   },
   {
   "id": "m6",
   "texte": "Engager un plan global de rénovation de nos infrastructures pour les adapter au changement climatique.",
-  "ref": "Planifier l'adaptation au changement climatique p.37",
+  "ref": "Les grands chantiers de la bifurcation écologique p.37",
   "themes": ["production","mesure clé", "industrie", "écologie"],
   "profils": ["écologiste"]
+  },
+  {
+  "id": "m7",
+  "texte": "Garantir, quoi qu'il en coûte, l'accès à l'eau courante potable à tous les habitants des Outre-mer.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.39",
+  "themes": ["outre-mer","mesure clé"],
+  "profils": ["outre-mer"]
+  },
+  {
+  "id": "m8",
+  "texte": "Créer un pôle public des transports et de la mobilité.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.40",
+  "themes": ["transports publics","mesure clé"],
+  "profils": ["écologiste"]
+  },
+  {
+  "id": "m9",
+  "texte": "Planifier le passage à 100 % d'énergie renouvelables avec un double mot d'ordre: sobriété et énergétiques.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.42",
+  "themes": ["écologie","mesure clé", "énergie"],
+  "profils": ["écologiste"]
+  },
+  {
+  "id": "m10",
+  "texte": "Refaire l'isolation d'au moins 700 000 logements par an.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.43",
+  "themes": ["écologie","mesure clé"],
+  "profils": ["écologiste"]
+  },
+  {
+  "id": "m11",
+  "texte": "Interdire les fermes-usines.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.45",
+  "themes": ["écologie","mesure clé"],
+  "profils": ["écologiste"]
+  },
+  {
+  "id": "m12",
+  "texte": "Structurer un service public du réemploi, avec la mise en place de formations pour certains métiers (électricité, électronique, bâtiment, textile).",
+  "ref": "Les grands chantiers de la bifurcation écologique p.46",
+  "themes": ["écologie","mesure clé", "emploi", "énergie"],
+  "profils": ["écologiste", "salarié.e"]
+  },
+  {
+  "id": "m13",
+  "texte": "Instaurer une agriculture relocalisée, diversifiée et écologique et créer 500 000 emplois agricoles.",
+  "ref": "Les grands chantiers de la bifurcation écologique p.46",
+  "themes": ["écologie","mesure clé", "emploi", "énergie", "production"],
+  "profils": ["écologiste", "salarié.e"]
   }
 ]
