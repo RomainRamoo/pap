@@ -52,8 +52,8 @@
   "id": "m8",
   "texte": "Créer un pôle public des transports et de la mobilité.",
   "ref": "Les grands chantiers de la bifurcation écologique p.40",
-  "themes": ["transports publics","mesure clé"],
-  "profils": ["écologiste"]
+  "themes": ["transports publics","mesure clé", "emploi"],
+  "profils": ["écologiste", "fonctionnaire"]
   },
   {
   "id": "m9",
@@ -81,7 +81,7 @@
   "texte": "Structurer un service public du réemploi, avec la mise en place de formations pour certains métiers (électricité, électronique, bâtiment, textile).",
   "ref": "Les grands chantiers de la bifurcation écologique p.46",
   "themes": ["écologie","mesure clé", "emploi", "énergie"],
-  "profils": ["écologiste", "salarié.e"]
+  "profils": ["écologiste", "salarié.e", "fonctionnaire"]
   },
   {
   "id": "m13",
@@ -89,5 +89,33 @@
   "ref": "Les grands chantiers de la bifurcation écologique p.46",
   "themes": ["écologie","mesure clé", "emploi", "énergie", "production"],
   "profils": ["écologiste", "salarié.e"]
+  },
+  {
+  "id": "m14",
+  "texte": "Revenir sur les privatisations (aéoroports, autoroutes, Française des jeux, etc.).",
+  "ref": "L'ère d'un nouveau collectivisme p.53",
+  "themes": ["mesure clé", "emploi", "production", "transport public"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m15",
+  "texte": "Empêcher le droit de propriété privée de prévaloire sur la protection de l'eau, de l'air, de l'alimentation, du vivant, de la forêt, de la santé et de l'énergie.",
+  "ref": "L'ère d'un nouveau collectivisme écologique p.54",
+  "themes": ["écologie","mesure clé", "énergie", "santé"],
+  "profils": ["écologiste"]
+  },
+  {
+  "id": "m16",
+  "texte": "Créer un droit de préemption pour permettre aux salariés de reprendre leur entreprise sous la forme d'une coopérative.",
+  "ref": "L'ère d'un nouveau collectivisme écologique p.55",
+  "themes": ["mesure clé", "production", "emploi", "industrie"],
+  "profils": ["salarié.e"]
+  },
+  {
+  "id": "m17",
+  "texte": "Généraliser l'économie sociale et solidaire (ESS) et protéger le secteur associatif.",
+  "ref": "L'ère d'un nouveau collectivisme écologique p.56",
+  "themes": ["mesure clé", "solidarité"],
+  "profils": ["associatif"]
   }
 ]
