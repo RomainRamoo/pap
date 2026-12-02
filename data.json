@@ -94,7 +94,7 @@
   "id": "m14",
   "texte": "Revenir sur les privatisations (aéoroports, autoroutes, Française des jeux, etc.).",
   "ref": "L'ère d'un nouveau collectivisme p.53",
-  "themes": ["mesure clé", "emploi", "production", "transport public"],
+  "themes": ["mesure clé", "emploi", "production", "transports publics"],
   "profils": ["salarié.e", "fonctionnaire"]
   },
   {
@@ -117,5 +117,61 @@
   "ref": "L'ère d'un nouveau collectivisme écologique p.56",
   "themes": ["mesure clé", "solidarité"],
   "profils": ["associatif"]
+  },
+  {
+  "id": "m18",
+  "texte": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) et interdire la << réduflation>> (réduction des quantités pour le même prix).",
+  "ref": "Partager les richesses p.57",
+  "themes": ["mesure clé", "solidarité", "énergie", "économie"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m19",
+  "texte": "Rendre l'impôt sur le revenu plus progressif avec un barème à 14 tranches contre 5 aujourd'hui.",
+  "ref": "Partager les richesses p.58",
+  "themes": ["mesure clé", "économie"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m20",
+  "texte": "Porter immédiatement le SMIC mensuel à 1700 euros net et indexer les salaires sur l'inflation dans le privé comme dans la fonction publique.",
+  "ref": "Partager les richesses p.60",
+  "themes": ["mesure clé", "solidarité", "économie"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m21",
+  "texte": "Instaurer une taxe réelle sur les transactions financières.",
+  "ref": "Un pacte productif pour répondre aux besoins p.63",
+  "themes": ["mesure clé", "économie"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m22",
+  "texte": "Créer un pôle public bancaire et de l'assurance et transformer la Banque publique d'investissement (BPI) en véritable banque publique des besoins productifs.",
+  "ref": "Un pacte productif pour répondre aux besoins p.64",
+  "themes": ["mesure clé", "économie", "production"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m23",
+  "texte": "Etablir de nouveaux indicateurs statistiques de progrès humain pour mettre l'économie au service du bien-vivre (santé, éducation, etc.).",
+  "ref": "Un pacte productif pour répondre aux besoins p.65",
+  "themes": ["mesure clé", "économie", "santé", "éducation"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m24",
+  "texte": "Proposer la modification du traité de fonctionnement de l'Union européenne (TFUE) et du statut de la BCE pour lui permettre d'acheter de la dette publique sans passer par les banques privées en mettant notamment en place une autorisation de découvert des Etats auprès d'elle.",
+  "ref": "Un pacte productif pour répondre aux besoins p.66",
+  "themes": ["mesure clé", "économie", "U.E"],
+  "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+  "id": "m25",
+  "texte": "Renforcer les sanctions pour les retards de paiement des grands groupes aux TPE-PME.",
+  "ref": "Un pacte productif pour répondre aux besoins p.67",
+  "themes": ["mesure clé", "économie", "industrie"],
+  "profils": ["salarié.e", "fonctionnaire"]
   }
 ]
