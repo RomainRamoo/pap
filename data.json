@@ -276,7 +276,7 @@
   "id": "m40",
   "texte": "Mettre en oeuvre un plan d'éradication des violences à l'encontre des personnes LGBTI.",
   "ref": "Une République de l'égalité réelle et des droits nouveaux p.91",
-  "themes": ["mesure clé", "solidarité", "protection"],
+  "themes": ["mesure clé", "solidarité", "protéction"],
   "profils": ["LGBTI"]
   },
   {
@@ -304,21 +304,21 @@
     "id": "m44",
     "texte": "Adopter une loi de lutte contre les violences sexistes et sexuelles et allouer les 3 milliards de budget demandés par les associations.",
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.96",
-    "themes": ["mesure clé", "protéction", "solidarité"],
+    "themes": ["mesure clé", "protection", "solidarité"],
     "profils": ["femmes", "associatif", "LGBTI"]
   },
   {
     "id": "m45",
     "texte": "Garantir l'égal accès et l'effectivité du droit à l’IVG, tout commele choix de la méthode d’IVG, et supprimer la double clause de conscience des médecins.",
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.97",
-    "themes": ["mesure clé", "protéction", "santé"],
+    "themes": ["mesure clé", "protection", "santé"],
     "profils": ["femmes", "associatif"]
   },
   {
     "id": "m46",
     "texte": "Créer un véritable service public de la petite enfance.",
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.98",
-    "themes": ["mesure clé","protéction", "solidarité","jeunesse"],
+    "themes": ["mesure clé","protection", "solidarité","jeunesse"],
     "profils": ["parent", "associatif"]
   }
 ]
