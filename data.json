@@ -292,5 +292,34 @@
   "ref": "Une République de l'égalité réelle et des droits nouveaux p.92",
   "themes": ["mesure clé", "solidarité", "économie"],
   "profils": ["retraité", "parent"]
+  },
+  {
+    "id": "m43",
+    "texte": "Lutter contre le temps partiel contraint qui touche à 80 % des femmes.",
+    "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.95",
+    "themes": ["mesure clé", "égalité", "emploi"],
+    "profils": ["femmes"]
+  },
+  {
+    "id": "m44",
+    "texte": "Adopter une loi de lutte contre les violences sexistes et sexuelles et allouer les 3 milliards de budget demandés par les associations.",
+    "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.96",
+    "themes": ["mesure clé", "protéction", "solidarité"],
+    "profils": ["femmes", "associatif", "lgbti"]
+  },
+  {
+    "id": "m45",
+    "texte": "Garantir l'égal accès et l'effectivité du droit à l’IVG, tout commele choix de la méthode d’IVG, et supprimer la double clause de conscience des médecins.",
+    "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.97",
+    "themes": ["mesure clé", "protéction", "santé"],
+    "profils": ["femmes", "associatif"]
+  },
+  {
+    "id": "m46",
+    "texte": "Créer un véritable service public de la petite enfance.",
+    "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.98",
+    "themes": ["mesure clé","protéction",
+      "solidarité","jeunesse"],
+    "profils": ["parent", "associatif"]
   }
 ]
