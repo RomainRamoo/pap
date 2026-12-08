@@ -305,7 +305,7 @@
     "texte": "Adopter une loi de lutte contre les violences sexistes et sexuelles et allouer les 3 milliards de budget demandés par les associations.",
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.96",
     "themes": ["mesure clé", "protéction", "solidarité"],
-    "profils": ["femmes", "associatif", "lgbti"]
+    "profils": ["femmes", "associatif", "LGBTI"]
   },
   {
     "id": "m45",
@@ -318,8 +318,7 @@
     "id": "m46",
     "texte": "Créer un véritable service public de la petite enfance.",
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.98",
-    "themes": ["mesure clé","protéction",
-      "solidarité","jeunesse"],
+    "themes": ["mesure clé","protéction", "solidarité","jeunesse"],
     "profils": ["parent", "associatif"]
   }
 ]
