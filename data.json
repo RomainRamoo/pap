@@ -8,10 +8,10 @@
   },
   {
     "id": "m2",
-    "texte": "Faire des Outre-mer des territoires pilotes de la planification écologique : circuits courts, autonomie énergétique et 100 % renouvelable, autosuffisance alimentaire, politique maritime, protéction de la biodiversité.",
+    "texte": "Faire des Outre-mer des territoires pilotes de la planification écologique : circuits courts, autonomie énergétique et 100 % renouvelable, autosuffisance alimentaire, politique maritime, protection de la biodiversité.",
     "ref": "Planification écologique p.29",
-    "themes": ["écologie", "mesure clé", "outre-mer"],
-    "profils": ["écologiste", "outre-mer"]
+    "themes": ["écologie", "mesure clé", "Outre-mer"],
+    "profils": ["écologiste", "Outre-mer"]
   },
   {
   "id": "m3",
@@ -45,8 +45,8 @@
   "id": "m7",
   "texte": "Garantir, quoi qu'il en coûte, l'accès à l'eau courante potable à tous les habitants des Outre-mer.",
   "ref": "Les grands chantiers de la bifurcation écologique p.39",
-  "themes": ["outre-mer","mesure clé"],
-  "profils": ["outre-mer"]
+  "themes": ["Outre-mer","mesure clé"],
+  "profils": ["Outre-mer"]
   },
   {
   "id": "m8",
@@ -276,7 +276,7 @@
   "id": "m40",
   "texte": "Mettre en oeuvre un plan d'éradication des violences à l'encontre des personnes LGBTI.",
   "ref": "Une République de l'égalité réelle et des droits nouveaux p.91",
-  "themes": ["mesure clé", "solidarité", "protéction"],
+  "themes": ["mesure clé", "solidarité", "protection"],
   "profils": ["LGBTI"]
   },
   {
@@ -320,5 +320,47 @@
     "ref": "Entrer pleinement dans l’ère de l'émancipation des femmes p.98",
     "themes": ["mesure clé","protection", "solidarité","jeunesse"],
     "profils": ["parent", "associatif"]
+  },
+  {
+    "id": "m47",
+    "texte": "Mettre en oeuvre un plan d'action pour analyser, prévenir et lutter contre l'islamophobie, l'antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire.",
+    "ref": "Faire triompher l'égalité contre le racisme et les discriminations p.101",
+    "themes": ["mesure clé","protection", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m48",
+    "texte": "Garantir le droit du sol intégral à tous les enants nés en France, le rétablir sur l'ensemble du territoire national et faciliter l'accès à la nationalité française.",
+    "ref": "Faire triompher l'égalité contre le racisme et les discriminations p.103",
+    "themes": ["mesure clé","protection", "solidarité"],
+    "profils": ["associatif", "parent"]
+  },
+  {
+    "id": "m49",
+    "texte": "Instaurer le 4 février comme jour férié national en mémoire des victimes de l'esclavage et de leurs luttes s'ajoutant au jour de commémoration spécifique à chaque territoire d'Outre-mer.",
+    "ref": "Faire triompher l'égalité contre le racisme et les discriminations p.103",
+    "themes": ["mesure clé", "solidarité", "égalité"],
+    "profils": ["associatif", "Outre-mer"]
+  },
+  {
+    "id": "m50",
+    "texte": "Mettre en place le récépissé de contrôle d'identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions.",
+    "ref": "Faire triompher l'égalité contre le racisme et les discriminations p.104",
+    "themes": ["mesure clé", "égalité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m51",
+    "texte": "Aider les victimes des pollutions et les lanceurs d'alerte grâce à un fonds abondé par les consommations polluantes.",
+    "ref": "Les nouveaux droits de l'espèce: protéger les biens communs p.109",
+    "themes": ["mesure clé", "protection", "santé", "écologie"],
+    "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m52",
+    "texte": "Consacrer une <<règle bleue>> sur le principe de la <<règle verte>>: ne pas prélever, ni transformer, ni polluer le cycle de l'eau au-delà de ce que la nature peut reconstituer.",
+    "ref": "Les nouveaux droits de l'espèce: protéger les biens communs p.111",
+    "themes": ["mesure clé", "protection", "écologie"],
+    "profils": ["associatif", "écologiste"]
   }
 ]
