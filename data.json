@@ -362,5 +362,131 @@
     "ref": "Les nouveaux droits de l'espèce: protéger les biens communs p.111",
     "themes": ["mesure clé", "protection", "écologie"],
     "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m53",
+    "texte": "Interdire les coupes rases, sauf en cas d'impasse sanitaire avérée.",
+    "ref": "Les nouveaux droits de l'espèce: protéger les biens communs p.112",
+    "themes": ["mesure clé", "protection", "écologie"],
+    "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m54",
+    "texte": "Interdire les dépôts de brevets sur des organismes vivants pour empêcher l'appropriation d'espèces animales et végétales par des entrepries privées.",
+    "ref": "Les nouveaux droits de l'espèce: protéger les biens communs p.114",
+    "themes": ["mesure clé", "protection", "écologie"],
+    "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m55",
+    "texte": "Eradiquer l'illetrisme pour les jeunes sortis du système scolaire et les adultes à l'horiozon 2032.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.117",
+    "themes": ["mesure clé", "éducation", "égalité", "jeunesse"],
+    "profils": ["associatif", "parent"]
+  },
+  {
+    "id": "m56",
+    "texte": "Assurer la gratuité réelle de l'éducation publique, y compris de la cantine, du transport, des activités périscolaires, des manuels et des fournitures.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.118",
+    "themes": ["mesure clé", "éducation", "égalité", "jeunesse"],
+    "profils": ["parent"]
+  },
+  {
+    "id": "m57",
+    "texte": "Rattraper le gel du point d'indice depuis 2010 et ravaloriser les grilles salariales en engageant une négociation avec les organisations syndicales.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.120",
+    "themes": ["mesure clé", "économie"],
+    "profils": ["fonctionnaire", "parent"]
+  },
+  {
+    "id": "m58",
+    "texte": "Augmenter le nombre de classes et de lycées professionnels et agricoles publics.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.122",
+    "themes": ["mesure clé", "éducation", "jeunesse", "emploi"],
+    "profils": ["fonctionnaire", "parent"]
+  },
+  {
+    "id": "m59",
+    "texte": "Rehausser le niveau d'investissement public dans la recherche.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.124",
+    "themes": ["mesure clé", "économie", "jeunesse", "emploi", "santé"],
+    "profils": ["fonctionnaire", "salarié.e"]
+  },
+  {
+    "id": "m60",
+    "texte": "Garantir à tous les bacheliers l'accès sans sélection à la formation de leur choix en démantelant le système Parcoursup et restaurer le droit à la poursuite d'études en master.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.125",
+    "themes": ["mesure clé", "jeunesse", "éducation", "égalité"],
+    "profils": ["parent"]
+  },
+  {
+    "id": "m61",
+    "texte": "Instaurer une conscription citoyenne écologique.",
+    "ref": "Elever le niveau d'éducation et de savoirs p.127",
+    "themes": ["mesure clé", "jeunesse", "écologie", "éducation"],
+    "profils": ["parent", "écologiste"]
+  },
+  {
+    "id": "m62",
+    "texte": "Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an pour mener une politique culturelle ambitieuse, émancipatrice et à l'image de la France d'aujourd'hui.",
+    "ref": "Humaniser par la culture et le sport p.129",
+    "themes": ["mesure clé", "jeunesse", "éducation", "économie"],
+    "profils": ["parent", "retraité", "assiociatif", "LGBTI"]
+  },
+  {
+    "id": "m63",
+    "texte": "Favoriser la gratuité des activités sportives, en priorité pour les populations les plus pauvres.",
+    "ref": "Humaniser par la culture et le sport p.132",
+    "themes": ["mesure clé", "jeunesse", "éducation", "économie", "santé"],
+    "profils": ["parent", "retraité", "assiociatif"]
+  },
+  {
+    "id": "m64",
+    "texte": "Créer une association sportive et culturelle dans tous les établissements scolaires du premier degré pour rendre gratuite et accessible la pratique de ces activités encadrées par des professionnels.",
+    "ref": "Humaniser par la culture et le sport p.133",
+    "themes": ["mesure clé", "jeunesse", "éducation", "économie", "santé"],
+    "profils": ["parent", "assiociatif"]
+  },
+  {
+    "id": "m65",
+    "texte": "Intégrer la santé environnementale dans toutes les politiques publiques, notamment par une obligation d'évaluation santé-environnement des projets d'infrastructure et des lois.",
+    "ref": "Faire de la santé un enjeu global p.135",
+    "themes": ["mesure clé", "écologie", "santé"],
+    "profils": ["écologiste", "assiociatif"]
+  },
+  {
+    "id": "m66",
+    "texte": "Reconnaître les épidémies et les pandémies au titre des catastrophes naturelles.",
+    "ref": "Faire de la santé un enjeu global p.137",
+    "themes": ["mesure clé", "écologie", "santé", "économie"],
+    "profils": ["écologiste", "assiociatif"]
+  },
+  {
+    "id": "m67",
+    "texte": "Créer un ministère de la Production alimentaire.",
+    "ref": "Faire de la santé un enjeu global p.138",
+    "themes": ["mesure clé", "écologie", "santé"],
+    "profils": ["écologiste", "assiociatif"]
+  },
+  {
+    "id": "m68",
+    "texte": "Reconstruire le service public hospitalier et actionner tous les leviers contre les déserts médicaux.",
+    "ref": "Faire de la santé un enjeu global p.139",
+    "themes": ["mesure clé", "santé", "protection"],
+    "profils": ["retraité", "assiociatif", "handicap"]
+  },
+  {
+    "id": "m69",
+    "texte": "Renforcer le maillage territorial et les moyens des centres médico-psychologiques et des centres médico-psycho-pédagogiques.",
+    "ref": "Faire de la santé un enjeu global p.141",
+    "themes": ["mesure clé", "santé", "protection", "jeunesse"],
+    "profils": ["retraité", "assiociatif", "handicap", "parent"]
+  },
+  {
+    "id": "m70",
+    "texte": "Légaliser et encadrer par un monopole d'Etat la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l'addiction.",
+    "ref": "Faire de la santé un enjeu global p.142",
+    "themes": ["mesure clé", "santé", "protection", "jeunesse"],
+    "profils": ["retraité", "assiociatif", "handicap", "parent"]
   }
 ]
