@@ -5,6 +5,24 @@
   var requete = "";
   var $ = function (s) { return document.querySelector(s); };
 
+  /* Taille du texte réglable, mémorisée sur l'appareil */
+  var NIVEAUX = [100, 115, 130, 150, 175];
+  var niveau = 0;
+  try {
+    var enr = parseInt(localStorage.getItem("mpp-taille"), 10);
+    if (enr >= 0 && enr < NIVEAUX.length) niveau = enr;
+  } catch (e) { /* stockage indisponible */ }
+  function appliquerTaille() {
+    document.documentElement.style.fontSize = NIVEAUX[niveau] + "%";
+    $("#t-moins").disabled = niveau === 0;
+    $("#t-plus").disabled = niveau === NIVEAUX.length - 1;
+    try { localStorage.setItem("mpp-taille", String(niveau)); } catch (e) { /* ignoré */ }
+  }
+  $("#t-moins").addEventListener("click", function () { if (niveau > 0) { niveau--; appliquerTaille(); } });
+  $("#t-plus").addEventListener("click", function () { if (niveau < NIVEAUX.length - 1) { niveau++; appliquerTaille(); } });
+  $("#t-reset").addEventListener("click", function () { niveau = 0; appliquerTaille(); });
+  appliquerTaille();
+
   function el(tag, classe, texte) {
     var e = document.createElement(tag);
     if (classe) e.className = classe;

@@ -9,7 +9,14 @@
 </head>
 <body>
 <header class="top">
-  <h1>Mémo porte-à-porte</h1>
+  <div class="entete">
+    <h1>Mémo porte-à-porte</h1>
+    <div class="taille" role="group" aria-label="Taille du texte">
+      <button id="t-moins" type="button" aria-label="Réduire la taille du texte">A−</button>
+      <button id="t-reset" type="button" aria-label="Taille du texte par défaut">A</button>
+      <button id="t-plus" type="button" aria-label="Augmenter la taille du texte">A+</button>
+    </div>
+  </div>
   <input id="q" type="search" placeholder="Rechercher un mot-clé…" autocomplete="off" aria-label="Rechercher">
 </header>
 <main>

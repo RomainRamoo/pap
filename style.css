@@ -9,12 +9,16 @@
   --accent:#4fc3c6;--sur-accent:#06292a;--profil:#4a3a12;--profil-t:#ffe3a1;--theme:#1f3550;--theme-t:#c5dcf2}
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;font-size:100%}
 body{margin:0;background:var(--fond);color:var(--encre);
   font:1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 .top{position:sticky;top:0;background:var(--fond);padding:12px 14px 10px;z-index:2;border-bottom:1px solid var(--bord)}
-h1{font-size:1.15rem;margin:0 0 8px}
+h1{font-size:1.15rem;margin:0}
+.entete{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.taille{display:flex;gap:6px}
+.taille button{min-width:44px;padding:6px 10px;font-weight:600}
+button:disabled{opacity:.4;cursor:default}
 main{max-width:720px;margin:0 auto;padding:6px 14px 48px}
 .top{max-width:none}
 input,textarea,button{font:inherit;color:inherit}
