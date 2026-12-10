@@ -431,62 +431,62 @@
     "texte": "Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an pour mener une politique culturelle ambitieuse, émancipatrice et à l'image de la France d'aujourd'hui.",
     "ref": "Humaniser par la culture et le sport p.129",
     "themes": ["mesure clé", "jeunesse", "éducation", "économie"],
-    "profils": ["parent", "retraité", "assiociatif", "LGBTI"]
+    "profils": ["parent", "retraité", "associatif", "LGBTI"]
   },
   {
     "id": "m63",
     "texte": "Favoriser la gratuité des activités sportives, en priorité pour les populations les plus pauvres.",
     "ref": "Humaniser par la culture et le sport p.132",
     "themes": ["mesure clé", "jeunesse", "éducation", "économie", "santé"],
-    "profils": ["parent", "retraité", "assiociatif"]
+    "profils": ["parent", "retraité", "associatif"]
   },
   {
     "id": "m64",
     "texte": "Créer une association sportive et culturelle dans tous les établissements scolaires du premier degré pour rendre gratuite et accessible la pratique de ces activités encadrées par des professionnels.",
     "ref": "Humaniser par la culture et le sport p.133",
     "themes": ["mesure clé", "jeunesse", "éducation", "économie", "santé"],
-    "profils": ["parent", "assiociatif"]
+    "profils": ["parent", "associatif"]
   },
   {
     "id": "m65",
     "texte": "Intégrer la santé environnementale dans toutes les politiques publiques, notamment par une obligation d'évaluation santé-environnement des projets d'infrastructure et des lois.",
     "ref": "Faire de la santé un enjeu global p.135",
     "themes": ["mesure clé", "écologie", "santé"],
-    "profils": ["écologiste", "assiociatif"]
+    "profils": ["écologiste", "associatif"]
   },
   {
     "id": "m66",
     "texte": "Reconnaître les épidémies et les pandémies au titre des catastrophes naturelles.",
     "ref": "Faire de la santé un enjeu global p.137",
     "themes": ["mesure clé", "écologie", "santé", "économie"],
-    "profils": ["écologiste", "assiociatif"]
+    "profils": ["écologiste", "associatif"]
   },
   {
     "id": "m67",
     "texte": "Créer un ministère de la Production alimentaire.",
     "ref": "Faire de la santé un enjeu global p.138",
     "themes": ["mesure clé", "écologie", "santé"],
-    "profils": ["écologiste", "assiociatif"]
+    "profils": ["écologiste", "associatif"]
   },
   {
     "id": "m68",
     "texte": "Reconstruire le service public hospitalier et actionner tous les leviers contre les déserts médicaux.",
     "ref": "Faire de la santé un enjeu global p.139",
     "themes": ["mesure clé", "santé", "protection"],
-    "profils": ["retraité", "assiociatif", "handicap"]
+    "profils": ["retraité", "associatif", "handicap"]
   },
   {
     "id": "m69",
     "texte": "Renforcer le maillage territorial et les moyens des centres médico-psychologiques et des centres médico-psycho-pédagogiques.",
     "ref": "Faire de la santé un enjeu global p.141",
     "themes": ["mesure clé", "santé", "protection", "jeunesse"],
-    "profils": ["retraité", "assiociatif", "handicap", "parent"]
+    "profils": ["retraité", "associatif", "handicap", "parent"]
   },
   {
     "id": "m70",
     "texte": "Légaliser et encadrer par un monopole d'Etat la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l'addiction.",
     "ref": "Faire de la santé un enjeu global p.142",
     "themes": ["mesure clé", "santé", "protection", "jeunesse"],
-    "profils": ["retraité", "assiociatif", "handicap", "parent"]
+    "profils": ["retraité", "associatif", "handicap", "parent"]
   }
 ]
