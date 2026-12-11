@@ -488,5 +488,187 @@
     "ref": "Faire de la santé un enjeu global p.142",
     "themes": ["mesure clé", "santé", "protection", "jeunesse"],
     "profils": ["retraité", "associatif", "handicap", "parent"]
+  },
+  {
+    "id": "m71",
+    "texte": "Œuvrer à l'approfondissement d'un droit international de la biodiversité marine, notamment dans les grands fonds.",
+    "ref": "Entrer en mer sans saccage p.145",
+    "themes": ["mesure clé", "protection", "écologie", "international"],
+    "profils": ["retraité", "associatif", "écologiste"]
+  },
+  {
+    "id": "m72",
+    "texte": "Déployer l'éolien en mer, posé et flottant, pour atteindre au moins 45 gigawatts de puissance installée en 2050, ainsi que les énergies marines renouvelables (EMR), comme l'hydrolien ou l'énergie de la houle, dans le cadre du plan de bifurcation énergétique.",
+    "ref": "Entrer en mer sans saccage p.147",
+    "themes": ["mesure clé", "énergie", "écologie"],
+    "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m73",
+    "texte": "Créer en France un institut Océan de l'université des Nations unies et le doter d'un navire-université pour l'enseignement et la recherche.",
+    "ref": "Entrer en mer sans saccage p.149",
+    "themes": ["mesure clé", "éducation", "écologie", "international"],
+    "profils": ["retraité", "associatif", "écologiste"]
+  },
+  {
+    "id": "m74",
+    "texte": "Lutter contre la course à l'armement spatial tout en garantissant la souveraineté de la France face aux nouvelles menaces.",
+    "ref": "Mettre le spatial au service de l'intérêt général humain p.151",
+    "themes": ["mesure clé", "protection", "international", "spatial"],
+    "profils": ["retraité", "associatif", "parent"]
+  },
+  {
+    "id": "m75",
+    "texte": "Renforcer les moyens du Centre national d'études spatiales (CNES), qui redeviendra le maître d'Œuvre de la politique spatial française.",
+    "ref": "Mettre le spatial au service de l'intérêt général humain p.152",
+    "themes": ["mesure clé", "industrie", "international", "spatial"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m76",
+    "texte": "Proposer un nouveau traité international pour la non-appropriation des ressources spatiales et la démilitarisation de l'espace, basé sur le traité de la Lune que la France ratifiera.",
+    "ref": "Mettre le spatial au service de l'intérêt général humain p.153",
+    "themes": ["mesure clé", "spatial", "international"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m77",
+    "texte": "Garantir le droit à un accès minimal gratuit à internet.",
+    "ref": "Démocratiser la révolution numérique p.155",
+    "themes": ["mesure clé", "numérique", "solidarité"],
+    "profils": ["parent", "retraité"]
+  },
+  {
+    "id": "m78",
+    "texte": "Garantir la neutralité du Net, c'est-à-dire le droit d'accéder aux contenus et de les diffuser sans discrimination.",
+    "ref": "Démocratiser la révolution numérique p.157",
+    "themes": ["mesure clé", "numérique", "égalité", "jeunsesse"],
+    "profils": ["parent", "associatif", "LGBTI"]
+  },
+  {
+    "id": "m79",
+    "texte": "Créer la mission nationale de maîtrise de l'intelligence artificielle composée de chercheurs de disciplines scientifiques diverses, d'ingénieurs et de parlementaires ayant pour tâche d'impulser le développement des applications de l'IA utiles aux besoins sociaux et écologiques.",
+    "ref": "Démocratiser la révolution numérique p.159",
+    "themes": ["mesure clé", "numérique", "écologie", "jeunsesse"],
+    "profils": ["parent", "associatif"]
+  },
+  {
+    "id": "m80",
+    "texte": "Garantir la neutralité du Net, c'est-à-dire le droit d'accéder aux contenus et de les diffuser sans discrimination.",
+    "ref": "Démocratiser la révolution numérique p.157",
+    "themes": ["mesure clé", "numérique", "égalité", "jeunsesse"],
+    "profils": ["parent", "associatif", "LGBTI"]
+  },
+  {
+    "id": "m81",
+    "texte": "Instaurer le référendum d'initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution.",
+    "ref": "Le pouvoir au peuple p.163",
+    "themes": ["mesure clé", "6ème Répu", "égalité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m82",
+    "texte": "Convoquer une Constituante pour passer à la 6ème République.",
+    "ref": "Le pouvoir au peuple p.165",
+    "themes": ["mesure clé", "6ème Répu", "égalité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m83",
+    "texte": "Passer à une 6ème République, qui soit un régime parlementaire stable et d'intervention citoyenne.",
+    "ref": "Le pouvoir au peuple p.166",
+    "themes": ["mesure clé", "6ème Répu", "égalité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m84",
+    "texte": "Mettre en place un plan de séparation de l'argent et de l'Etat.",
+    "ref": "Le pouvoir au peuple p.166",
+    "themes": ["mesure clé", "6ème Répu", "économie"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m85",
+    "texte": "Garantir la liberté de conscience et l'application stricte de la laïcité.",
+    "ref": "Le pouvoir au peuple p.168",
+    "themes": ["mesure clé", "6ème Répu", "égalité", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m86",
+    "texte": "Démanteler les empires médiatiques des milliardaires.",
+    "ref": "Le pouvoir au peuple p.169",
+    "themes": ["mesure clé", "6ème Répu", "égalité", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m87",
+    "texte": "Elaborer une nouvelle stratégie antiterroriste.",
+    "ref": "Libertés publiques et sûreté p.171",
+    "themes": ["mesure clé", "protection", "égalité", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m88",
+    "texte": "Elaborer une nouvelle stratégie antiterroriste.",
+    "ref": "Libertés publiques et sûreté p.171",
+    "themes": ["mesure clé", "protection", "égalité", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m89",
+    "texte": "Refonder le service public de la police pour garantir le droit à la sûreté.",
+    "ref": "Libertés publiques et sûreté p.172",
+    "themes": ["mesure clé", "FDO"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m90",
+    "texte": "Rétablir la police de proximité comme pilier du service public et démanteler les brigades anticriminalité (BAC) ainsi que les brigades de répression des actions violentes motorisées (BRAV-M).",
+    "ref": "Libertés publiques et sûreté p.174",
+    "themes": ["mesure clé", "protection", "FDO"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m91",
+    "texte": "Confier au Parlement l'orientation de la politique pénale du pays par un débat annuel sur un texte soumis au vote.",
+    "ref": "Libertés publiques et sûreté p.175",
+    "themes": ["mesure clé", "FDO"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m92",
+    "texte": "Assurer un meilleur accès de toutes et tous à la justice en augmentant notamment l'aide juridictionnelle et en veillant au retour des tribunaux de proximité.",
+    "ref": "Libertés publiques et sûreté p.175",
+    "themes": ["mesure clé", "protection", "justice"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m93",
+    "texte": "Redonner aux communes le rôle de cellule de base de la démocratie locale, permettre leur libre association.",
+    "ref": "Libertés publiques et sûreté p.179",
+    "themes": ["mesure clé", "protection"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m94",
+    "texte": "Créer des éco-régions pour remplacer les régions actuelles, délimitées en cohérence avec les caractéristiques écologiques (bassins-versants, façades maritimes, massifs montagneux, etc.) et chargées de mettre en oeuvre la planification écologique et de protéger les communs (eau, air, sols).",
+    "ref": "Libertés publiques et sûreté p.181",
+    "themes": ["mesure clé", "protection", "écologie"],
+    "profils": ["associatif", écologiste]
+  },
+  {
+    "id": "m95",
+    "texte": "Défendre et reconstruire un maillage dense et accessible de transports en commun et de services publics, notamment dans les départements ruraux, les quartiers populaires et les Outre-mer, afin de garantir une maximale (de 15 à 30 minutes en voiture ou en transport collectif) entre tout lieu d'habitation et les services publics essentiels (école, gare, hôpital, bureau de poste).",
+    "ref": "Libertés publiques et sûreté p.182",
+    "themes": ["mesure clé", "protection", "transports publics", "Outre-mer", "égalité"],
+    "profils": ["parent", "retraité", "fonctionnaire", "salarié.e", "handicap", "Outre-mer"]
+  },
+  {
+    "id": "m96",
+    "texte": "Faire appliquer le droit inconditionnel à un hébergement d'urgence de qualité et atteindre l'objectif de << zéro sans-abri >> à l'issue du quinquennat.",
+    "ref": "Libertés publiques et sûreté p.183",
+    "themes": ["mesure clé", "protection", "solidarité"],
+    "profils": ["associatif"]
   }
 ]
