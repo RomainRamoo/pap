@@ -670,5 +670,96 @@
     "ref": "Libertés publiques et sûreté p.183",
     "themes": ["mesure clé", "protection", "solidarité"],
     "profils": ["associatif"]
+  },
+  {
+    "id": "m97",
+    "texte": "Engager un plan pluriannuel d'investissement et de développement des services publics (transports, éducation, santé, logement, culture) en partant des propositions formulées par les mouvements sociaux ultramarins eux-mêmes, notamment en Guyanne et à Mayotte.",
+    "ref": "Libertés publiques et sûreté p.185",
+    "themes": ["mesure clé", "économie", "éducation", "transports publics", "santé", "Outre-mer"],
+    "profils": ["associatif", "fonctionnaire", "retraité", "Outre-mer"]
+  },
+  {
+    "id": "m98",
+    "texte": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même.",
+    "ref": "Une France indépendante au service de la paix p.195",
+    "themes": ["mesure clé", "international"],
+    "profils": ["associatif", "retraité"]
+  },
+  {
+    "id": "m99",
+    "texte": "Donner la priorité à l'investissement dans les << encapacitants >> stratégiques, refonder et restaurer toutes les capacités de recherche, de formation et de production stratégique dans les domaines des sauts technologiques pour palier les dépendances militaires dans une trajectoire compatible avec la bifurcation écologique.",
+    "ref": "Une France indépendante au service de la paix p.197",
+    "themes": ["mesure clé", "international", "économie", "écologie"],
+    "profils": ["associatif", "retraité"]
+  },
+  {
+    "id": "m100",
+    "texte": "Réafirmer que l'ONU est le seul organe légitime pour la sécurité collective.",
+    "ref": "Une France indépendante au service de la paix p.199",
+    "themes": ["mesure clé", "international"],
+    "profils": ["associatif", "retraité"]
+  },
+  {
+    "id": "m101",
+    "texte": "Appuyer le droit international et la justice internationale pour que les mandats d'arrêt émis par la Cour pénale internationale (CPI) ainsi que les mesures conservatoires décrétées par la Cour internationale de justice (CJI) soient appliqués, et que tous les criminels de guerre soient jugés.",
+    "ref": "Une France indépendante au service de la paix p.200",
+    "themes": ["mesure clé", "international"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m102",
+    "texte": "Reconnaître le crime d'écocide.",
+    "ref": "Une France indépendante au service de la paix p.202",
+    "themes": ["mesure clé", "international", "écologie"],
+    "profils": ["associatif", "écologiste"]
+  },
+  {
+    "id": "m103",
+    "texte": "Porter au sein du Fonds monétaire international (FMI), de la Banque mondiale et de l'Organisation mondiale du commerce (OMC) des propositions de rupture avec le néolibéralisme international, et réinvestir la Conférence des Nations unies sur le commerce et le développement (CNUCED).",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.206",
+    "themes": ["mesure clé", "international", "économie"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m104",
+    "texte": "Faciliter l'accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.206",
+    "themes": ["mesure clé", "international", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m105",
+    "texte": "Construire des politiques internationales à partir des Outre-mer: préservation de l'Amazonie, aide aux peuples autochtones menacés par la montée des eaux et la sécheresse.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.208",
+    "themes": ["mesure clé", "international", "écologie", "Outre-mer"],
+    "profils": ["associatif", "Outre-mer"]
+  },
+  {
+    "id": "m106",
+    "texte": "Consacrer 0,7% du revenu national brut à une aide publique au développement débarassée du carcan néolibéral.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.209",
+    "themes": ["mesure clé", "international", "économie"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m107",
+    "texte": "Créer un réseau d'universités méditerranéennes et organiser un réseau méditeranéen de l'enseignement professionnel.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.210",
+    "themes": ["mesure clé", "international", "éducation", "emploi"],
+    "profils": ["associatif", "parent"]
+  },
+  {
+    "id": "m108",
+    "texte": "Bâtir une politique prenant en compte la réafirmation de la souveraineté des peuples africains et les transformations profondes de ce continent.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.211",
+    "themes": ["mesure clé", "international", "solidarité"],
+    "profils": ["associatif"]
+  },
+  {
+    "id": "m109",
+    "texte": "Défendre l'usage du français dans les institutions internationales.",
+    "ref": "Les nouvelles coopérations de la diplomatie altermondialiste p.212",
+    "themes": ["mesure clé", "international"],
+    "profils": ["associatif"]
   }
 ]
