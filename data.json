@@ -655,7 +655,7 @@
     "texte": "Créer des éco-régions pour remplacer les régions actuelles, délimitées en cohérence avec les caractéristiques écologiques (bassins-versants, façades maritimes, massifs montagneux, etc.) et chargées de mettre en oeuvre la planification écologique et de protéger les communs (eau, air, sols).",
     "ref": "Libertés publiques et sûreté p.181",
     "themes": ["mesure clé", "protection", "écologie"],
-    "profils": ["associatif", écologiste]
+    "profils": ["associatif", "écologiste"]
   },
   {
     "id": "m95",
