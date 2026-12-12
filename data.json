@@ -978,5 +978,138 @@
     "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
     "themes": ["industrie", "production", "économie"],
     "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m141",
+    "texte": "Planifier la construction de modèles de voitures électriques légères et abordables.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie"],
+    "profils": ["salarié.e", "écologiste"]
+  },
+  {
+    "id": "m142",
+    "texte": "Développer une filière française de bombardiers d’eau et de drones pour lutter contre les feux de forêts.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "protection", "production"],
+    "profils": ["retraité", "associatif"]
+  },
+  {
+    "id": "m143",
+    "texte": "Proposer des contrats de transition agroécologique sur plusieurs années aux agriculteurs, ouvrant droit à un accompagnement public pour les aider à adapter et transformer leur activité.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["production", "solidarité"],
+    "profils": ["écologiste", "associatif"]
+  },
+  {
+    "id": "m144",
+    "texte": "Relocaliser 80 principes actifs nécessaires pour des médicaments stratégiques en 5 ans en priorisant les antibiotiques, antidouleurs, antiépileptiques et spécialités de réanimation.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["santé", "production", "industrie"],
+    "profils": ["salarié.e", "handicap", "retraité"]
+  },
+  {
+    "id": "m145",
+    "texte": "Faire adopter un plan de sortie des dépendances numériques par toutes les administrations publiques, collectivités locales et entreprises publiques.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["numérique", "emploi"],
+    "profils": ["fonctionnaire", "associatif"]
+  },
+  {
+    "id": "m146",
+    "texte": "Planifier le rattrapage de la France en matière de robotisation de l’industrie pour revenir à hauteur avec l’Allemagne, soit 400 robots pour 10 000 salariés.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["emploi", "industrie", "production", "numérique"],
+    "profils": ["salarié.e"]
+  },
+  {
+    "id": "m147",
+    "texte": "Développer des filières de robotique dans la santé, la mer et l’espace.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["santé", "production", "spatial", numérique],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m148",
+    "texte": "Relancer l’observation spatiale de la Terre au service de la lutte contre le changement climatique grâce à un programme placé sous la responsabilité du Centre national d’études spatiales (CNES).",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["spatial", "numérique", "écologie"],
+    "profils": ["parent", "écologiste"]
+  },
+  {
+    "id": "m149",
+    "texte": "Structurer une filière textile autour du lin pour garantir une offre de vêtements français accessibles et développer massivement le réemploi.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["industrie", "emploi"],
+    "profils": ["salarié.e"]
+  },
+  {
+    "id": "m150",
+    "texte": "Réviser le Code des marchés publics pour favoriser les entreprises sociales et solidaires, écologiques et locales.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["écologie", "solidarité", "production", "entreprise"],
+    "profils": ["écologiste", "salarié.e"]
+  },
+  {
+    "id": "m151",
+    "texte": "Faire l’inventaire et l’évaluation des accords de libre-échange déjà appliqués et imposer le respect des normes sociales et écologiques pour la commercialisation des produits importés en France.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["écologie", "solidarité", "production"],
+    "profils": ["écologiste", "salarié.e"]
+  },
+  {
+    "id": "m152",
+    "texte": "Instaurer des droits de douane sur des critères écologiques (émissions carbone, pollution, consommation d’eau).",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
+    "themes": ["écologie", "économie"],
+    "profils": ["écologiste"]
+  },
+  {
+    "id": "m153",
+    "texte": "Mettre fin aux niches fiscales sur le kérosène pour limiter le dumping exercé par l’e-commerce depuis l’étranger.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "numérique"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m154",
+    "texte": "Instaurer une taxe kilométrique aux frontières de la France pour dissuader les délocalisations et l’importation de produits trop éloignés.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "protection", "industrie", "production"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m155",
+    "texte": "Exiger un dépôt de garantie préalable auprès de la Banque de France en contrepartie d’un investissement étranger dans le pays.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "protection"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m156",
+    "texte": "Supprimer les avantages fiscaux sur l’épargne française investie à l’étranger, notamment pour l’assurance-vie.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "protection"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m157",
+    "texte": "Établir des critères de localisation de l’activité pour la commande publique nationale et locale ainsi que pour l’accord des aides aux entreprises.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "protection", "entreprise"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m158",
+    "texte": "Rendre effectives les peines de réquisition d’intérêt général pour toute délocalisation ou fermeture d’activité.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "entreprise", "protection"],
+    "profils": ["salarié.e", "retraité"]
+  },
+  {
+    "id": "m159",
+    "texte": "Renégocier le cadre de l’Organisation mondiale du commerce (OMC).",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.35",
+    "themes": ["économie", "international"],
+    "profils": ["salarié.e", "retraité"]
   }
 ]
