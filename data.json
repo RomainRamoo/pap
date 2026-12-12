@@ -902,4 +902,81 @@
     "themes": ["écologie", "Outre-mer", "protection"],
     "profils": ["écologiste", "Outre-mer"]
   }
+  {
+    "id": "m130",
+    "texte": "Créer une agence pour les relocalisations, placée sous la tutelle du conseil à la planification écologique, en charge du recensement des secteurs industriels indispensables à la souveraineté nationale et à la bifurcation écologique ainsi que de l’établissement d’un plan de relocalisation pour chaque filière ou production stratégique identifiée.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.31",
+    "themes": ["écologie", "industrie", "production", "économie"],
+    "profils": ["écologiste", "salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m131",
+    "texte": "Engager un plan de reconstruction industrielle pour mettre fin à la dépendance de la France dans les domaines stratégiques (semi-conducteurs, médicaments, etc.).",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "production", "économie"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m132",
+    "texte": "Réformer et investir les comités stratégiques de filières (CSF) pour en faire de réels lieux d’élaboration de la planification écologique dans le domaine industriel.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "production", "économie", "écologie"],
+    "profils": ["salarié.e", "fonctionnaire", "écologiste"]
+  },
+  {
+    "id": "m133",
+    "texte": "Présenter chaque année devant le Parlement la stratégie industrielle globale des administrateurs de l’État, avec un débat en hémicycle suivi d’un vote.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "économie"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m134",
+    "texte": "Créer des pactes de commande publique entre l’État et certaines filières industrielles pour garantir un niveau de commandes publiques en échange du respect de certains critères écologiques et sociaux dans la production.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "production", "économie", "écologie"],
+    "profils": ["salarié.e", "écologiste"]
+  },
+  {
+    "id": "m135",
+    "texte": "Instaurer un contrat de bifurcation écologique garantissant les droits sociaux, la formation et la rémunération des salariés pour leur assurer un cadre protecteur en cas de reconversion d’une entreprise.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "protection", "économie", "écologie", "solidarité"],
+    "profils": ["salarié.e", "écologiste"]
+  },
+  {
+    "id": "m136",
+    "texte": "Créer, pour les salariés, un droit de reprise d’activité préférentiel dans un but écologique, en cas de cession ou de fermeture d’entreprise, ainsi qu’un droit de préemption, en cas de pratiques contraires à l’intérêt écologique général.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.32",
+    "themes": ["industrie", "production", "économie", "écologie"],
+    "profils": ["salarié.e", "écologiste"]
+  },
+  {
+    "id": "m137",
+    "texte": "Conditionner les aides publiques versées aux entreprises à l’adoption des objectifs écologiques et sociaux définis par le Plan ; exiger le remboursement des aides en cas de non-respect des contreparties.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie", "écologie", "solidarité"],
+    "profils": ["salarié.e", "fonctionnaire", "écologiste"]
+  },
+  {
+    "id": "m138",
+    "texte": "Reprendre les sites en difficulté ou en cours de vente à l’étranger pour stopper l’hémorragie dans les secteurs stratégiques comme la chimie, l’automobile, le numérique.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie", "numérique"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m139",
+    "texte": "Produire en France l’acier décarboné dont nous avons besoin pour la bifurcation écologique, notamment en nationalisant ArcelorMittal France.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie", "écologie"],
+    "profils": ["salarié.e", "fonctionnaire", "écologiste"]
+  },
+  {
+    "id": "m140",
+    "texte": "Constituer une réserve stratégique nationale d’acier et de minerai.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  }
 ]
