@@ -957,5 +957,26 @@
     "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
     "themes": ["industrie", "production", "économie", "écologie", "solidarité"],
     "profils": ["salarié.e", "fonctionnaire", "écologiste"]
+  },
+  {
+    "id": "m138",
+    "texte": "Reprendre les sites en difficulté ou en cours de vente à l’étranger pour stopper l’hémorragie dans les secteurs stratégiques comme la chimie, l’automobile, le numérique.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie", "numérique"],
+    "profils": ["salarié.e", "fonctionnaire"]
+  },
+  {
+    "id": "m139",
+    "texte": "Produire en France l’acier décarboné dont nous avons besoin pour la bifurcation écologique, notamment en nationalisant ArcelorMittal France.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie", "écologie"],
+    "profils": ["salarié.e", "fonctionnaire", "écologiste"]
+  },
+  {
+    "id": "m140",
+    "texte": "Constituer une réserve stratégique nationale d’acier et de minerai.",
+    "ref": "Produire nous-mêmes pour répondre aux besoins p.33",
+    "themes": ["industrie", "production", "économie"],
+    "profils": ["salarié.e", "fonctionnaire"]
   }
 ]
