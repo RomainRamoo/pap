@@ -542,21 +542,21 @@
     "id": "m78",
     "texte": "Garantir la neutralité du Net, c'est-à-dire le droit d'accéder aux contenus et de les diffuser sans discrimination.",
     "ref": "Démocratiser la révolution numérique p.157",
-    "themes": ["mesure clé", "numérique", "égalité", "jeunsesse"],
+    "themes": ["mesure clé", "numérique", "égalité", "jeunesse"],
     "profils": ["parent", "associatif", "LGBTI"]
   },
   {
     "id": "m79",
     "texte": "Créer la mission nationale de maîtrise de l'intelligence artificielle composée de chercheurs de disciplines scientifiques diverses, d'ingénieurs et de parlementaires ayant pour tâche d'impulser le développement des applications de l'IA utiles aux besoins sociaux et écologiques.",
     "ref": "Démocratiser la révolution numérique p.159",
-    "themes": ["mesure clé", "numérique", "écologie", "jeunsesse"],
+    "themes": ["mesure clé", "numérique", "écologie", "jeunesse"],
     "profils": ["parent", "associatif"]
   },
   {
     "id": "m80",
     "texte": "Garantir la neutralité du Net, c'est-à-dire le droit d'accéder aux contenus et de les diffuser sans discrimination.",
     "ref": "Démocratiser la révolution numérique p.157",
-    "themes": ["mesure clé", "numérique", "égalité", "jeunsesse"],
+    "themes": ["mesure clé", "numérique", "égalité", "jeunesse"],
     "profils": ["parent", "associatif", "LGBTI"]
   },
   {
@@ -1025,7 +1025,7 @@
     "id": "m147",
     "texte": "Développer des filières de robotique dans la santé, la mer et l’espace.",
     "ref": "Produire nous-mêmes pour répondre aux besoins p.34",
-    "themes": ["santé", "production", "spatial", numérique],
+    "themes": ["santé", "production", "spatial", "numérique"],
     "profils": ["salarié.e", "retraité"]
   },
   {
